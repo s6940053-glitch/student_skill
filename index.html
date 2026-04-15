@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Matcher</title>
+</head>
+<body>
+
+    <h1>🎓 Skill-Based Job Matcher</h1>
+
+    <form method="POST">
+        <input type="text" name="skills" placeholder="Enter skills (typing, english)">
+        <button type="submit">Find Jobs</button>
+    </form>
+
+    <h2>Recommended Jobs:</h2>
+    <ul>
+        {% for job in jobs %}
+            <li>{{ job }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
